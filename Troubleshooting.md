@@ -1,4 +1,3 @@
-# Troubleshooting
 ## `yarn`: command not found
 
 **Issue**: Command not found due to path being overriden
@@ -61,3 +60,4 @@ This will first make docker desktop look like there are no instances of the mach
 
 - Step 3: Restart docker desktop (in case you are using it)
 - Step 4: Newly launch the command palette and attach the docker image from vscode and enjoy having `code` ready again :P
+
