@@ -46,3 +46,7 @@ Nvm                                                 |   ✔️    |           | 
 Certora                                             |         |   ✔️      |                 |        |                    |          |            |              |         ✔️            
 add2                                                |   ✔️    |           |                 |        |                    |          |            |              |                      
 plugins for vscode                                  |         |   ✔️      |                 |        |                    |          |            |              |                      
+ganache                                             |   ✔️    |           |                 |        |                    |          |            |              |                      
+truffle                                             |   ✔️    |           |                 |        |                    |          |            |              |                      
+4nalyz3r                                            |         |   ✔️      |      ✔️          |        |                    |          |            |              |                      
+
