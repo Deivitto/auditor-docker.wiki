@@ -7,7 +7,7 @@
 Feature                                             | Default | Installer | Static Analyzer | Fuzzer | Symbolic Execution | Language | Decompiler | Disassembler | Formal Verification
 :-----------------------------------------------------:|:---------:|:-----------:|:-----------------:|:--------:|:--------------------:|:----------:|:------------:|:--------------:|:--------------------:
 Ubuntu 22:04                                        |   ✔️    |           |                 |        |                    |          |            |              |                      
-ethereum                                            |   ✔️    |           |                 |        |                    |   ✔️     |            |              |                      
+ethereum                                            |   ✔️    |           |                 |        |                    |         |            |              |                      
 nano                                                |   ✔️    |           |                 |        |                    |          |            |              |                      
 Python3.9                                           |   ✔️    |           |                 |        |                    |   ✔️     |            |              |                      
 Git                                                 |   ✔️    |           |                 |        |                    |          |            |              |                      
