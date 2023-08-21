@@ -23,6 +23,7 @@
 - **Cast**: https://github.com/foundry-rs/foundry/tree/master/crates/cast
 - **Chisel**: https://github.com/foundry-rs/foundry/tree/master/crates/chisel
 - **Halmos**: https://github.com/a16z/halmos/
+- **4nalyz3r**: https://github.com/Picodes/4naly3er
 - **Echidna**: https://github.com/crytic/echidna
 - **Slither**: https://github.com/crytic/slither
 - **Pessimistic**: https://github.com/pessimistic-io/slitherin
@@ -33,6 +34,8 @@
 - **Etheno**: https://github.com/crytic/etheno
 - **Prover**: https://github.com/Certora/Tutorials
 - **Mythril**: https://github.com/ConsenSys/mythril
+- **Ganache**:https://trufflesuite.com/ganache/
+- **Truffle**:https://trufflesuite.com/truffle/
 - **Noir**: https://noir-lang.org/getting_started/nargo_installation/
 - **Julia**: https://julialang.org/
 - **Circom**: https://github.com/iden3/circom
