@@ -4,13 +4,13 @@
 
 **Where**: Version 0.0.1 of the auditor toolbox
 
-**Breaks**: Launching
+**Breaks**: Using `yarn`
 
 
-Go to the line at .bashrc that is says :home but not $PATH:home
+Go to the line at .bashrc that says :home but not $PATH:home
 ```diff
 export PATH="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin:$PATH"
-- export PATH="$PATH:/home/whitehat/.nvm/versions/node/v18.17.1/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/whitehat/.local/bin"
+- export PATH=":/home/whitehat/.nvm/versions/node/v18.17.1/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/whitehat/.local/bin"
 + export PATH="$PATH:/home/whitehat/.nvm/versions/node/v18.17.1/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/whitehat/.local/bin"
 . "$HOME/.cargo/env"
 ```
