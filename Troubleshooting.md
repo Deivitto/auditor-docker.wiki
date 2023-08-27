@@ -17,6 +17,8 @@ export PATH="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin:$PATH"
 ## Parent system out of time
 **Issue**: Exit code 100
 
+**Where**: Windows running WSL system and this WSL system running the docker machine
+
 **Breaks**: on building, not even 2 seconds
 
 ```bash
