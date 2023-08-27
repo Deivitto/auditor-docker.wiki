@@ -7,7 +7,7 @@
 **Breaks**: Using `yarn`
 
 
-Go to the line at .bashrc that says :home but not $PATH:home
+Go to the line at .bashrc that says :home but not $PATH:home and do the following change
 ```diff
 export PATH="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin:$PATH"
 - export PATH=":/home/whitehat/.nvm/versions/node/v18.17.1/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/whitehat/.local/bin"
