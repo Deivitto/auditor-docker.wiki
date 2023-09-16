@@ -1,5 +1,5 @@
 ## heimdall failed to create file
-**Issue**: Command not found due to path being overriden
+**Issue**: Cant create heimdall config files inside .bifrost folder
 
 **Where**: Version 0.1.0' of the auditor toolbox
 
