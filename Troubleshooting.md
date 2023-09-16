@@ -1,3 +1,17 @@
+## heimdall failed to create file
+**Issue**: Command not found due to path being overriden
+
+**Where**: Version 0.1.0' of the auditor toolbox
+
+**Breaks**: Using `heimdal decompile`
+
+**Solution**: Run the command:
+```bash
+sudo chown -R whitehat:whitehat /home/whitehat/.bifrost/ /home/whitehat/.foundry/ && \
+    chmod -R 755 /home/whitehat/.bifrost/ /home/whitehat/.foundry/
+```
+
+
 ## `yarn`: command not found
 
 **Issue**: Command not found due to path being overriden
