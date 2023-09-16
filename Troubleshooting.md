@@ -3,7 +3,7 @@
 
 **Where**: Version 0.1.0' of the auditor toolbox
 
-**Breaks**: Using `heimdal decompile`
+**Breaks**: Using `heimdall decompile`
 
 **Solution**: Run the command:
 ```bash
