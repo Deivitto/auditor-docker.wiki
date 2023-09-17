@@ -48,6 +48,18 @@ sudo date -s "$(curl -s --head http://google.com | grep ^Date: | sed 's/Date: //
 
 **Breaks**: on use. Doesn't recognize `code`
 
+**Solution**: Run this command:
+
+```bash
+echo -e "\n# Point to the latest version of VS Code Remote server\nif [ -d \"${HOME}/.vscode-server/bin\" ]; then\n    LATEST_VSCODE_SERVER_DIR=\$(ls -td ${HOME}/.vscode-server/bin/*/ | head -n 1)\n    ln -sfn \"\${LATEST_VSCODE_SERVER_DIR}\" ${HOME}/.vscode-server/bin/latest/\n    sudo ln -sfn \"\${LATEST_VSCODE_SERVER_DIR}/bin/remote-cli/code\" /usr/local/bin/code\nfi" >> ~/.bashrc
+source ~/.bashrc
+```
+
+Now it should work in each bash instance.
+
+<details>
+  <summary>Deprecated workarounds</summary>
+  
 ### Solution 1: Sometimes work
 
 Use this command to append to the file `.bashrc` an alias to find the vscode `code` command
@@ -76,4 +88,4 @@ This will first make docker desktop look like there are no instances of the mach
 
 - Step 3: Restart docker desktop (in case you are using it)
 - Step 4: Newly launch the command palette and attach the docker image from vscode and enjoy having `code` ready again :P
-
+</details>
