@@ -1,7 +1,7 @@
 ## heimdall failed to create file
 **Issue**: Cant create heimdall config files inside .bifrost folder
 
-**Where**: Version 0.1.0' of the auditor toolbox
+**Where**: Version `0.1.0` of the auditor toolbox
 
 **Breaks**: Using `heimdall decompile`
 
@@ -48,7 +48,7 @@ sudo date -s "$(curl -s --head http://google.com | grep ^Date: | sed 's/Date: //
 
 **Breaks**: on use. Doesn't recognize `code`
 
-**Where**: Version <0.1.2' of the auditor toolbox
+**Where**: Version `<0.1.2` of the auditor toolbox
 
 **Solution**: Run this command:
 
