@@ -48,6 +48,8 @@ sudo date -s "$(curl -s --head http://google.com | grep ^Date: | sed 's/Date: //
 
 **Breaks**: on use. Doesn't recognize `code`
 
+**Where**: Version <0.1.2' of the auditor toolbox
+
 **Solution**: Run this command:
 
 ```bash
