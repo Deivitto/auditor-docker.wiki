@@ -63,4 +63,39 @@ v0.1.1                latest    6da33972ddad   4 days ago          4.17GB
 docker images
 ```
 
+## See your existing containers
+```
+CONTAINER ID   IMAGE             COMMAND       CREATED       STATUS                     PORTS     NAMES
+aba112043b4c   v0.1.1            "/bin/bash"   2 weeks ago   Up 11 days                           jovial_poincare
+```
+```bash
+docker ps -a
+```
+
+# VS Code work with docker
+If as me you expect to work with VSCode, here is the workflow for it. 
+
+## Pre-requisite
+- You need a builded image
+- Run an image as mentioned before.
+ - NOTE: If you have a already existing container, run `docker start NAME_OF_THE_CONTAINER/ID_OF_THE_CONTAINER` 
+- [VSCode Docker extension](https://code.visualstudio.com/docs/containers/overview)
+
+## Now
+
+After installing the extension, run the command palette and type `Attach to running container...`. This command will attach the instance of the machine to the VSCode instance.
+
+![VS Code](https://github.com/Deivitto/auditor-docker/assets/26606295/8fd7a7ed-5d2a-4cef-bcd8-400c099664a0)
+
+Open de Command Pallete
+
+![Command Pallette](https://github.com/Deivitto/auditor-docker/assets/26606295/f7bdd719-4ad1-4591-96fc-6ceadf1dccaa)
+
+If the name of the machine is jovial_poincare for example, select it
+
+![Attach To](https://github.com/Deivitto/auditor-docker/assets/26606295/290e0ec9-c425-478f-aba8-76e5ef35f071)
+
+>NOTE: You can docker run `-d` to run the docker machine in the background, with the objective of using the VSCode docker extension.
+
+
 # Work in Progress
