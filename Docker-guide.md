@@ -111,4 +111,4 @@ If the name of the machine is jovial_poincare for example, select it
 >NOTE: You can docker run `-d` to run the docker machine in the background, with the objective of using the VSCode docker extension.
 
 
-# Work in Progress
+>Note: Work in Progress
