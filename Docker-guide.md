@@ -57,13 +57,15 @@ Now we create a working instance of the OS, for that we use `docker run`. Parts:
 - `-d`: means detached, so basically runs the process without showing you anything on the CLI, this is good for attaching to VSCode without extra windows.
 - `--rm`: 1 use instance. After exit everything is erased. Good for testing.
 - `-it`: to start a container and immediately begin interacting with its terminal
-- `-v` "$PWD":/home/whitehat/any-shared-folder-name: This specifies a volume in this case current folder (PWD) to be mounted as any-shared-folder-name in the container
+- `-v "$PWD":/home/whitehat/any-shared-folder-name`: This specifies a volume in this case current folder (PWD) to be mounted as any-shared-folder-name in the container
+- `--ulimit stack=100000000:100000000`: To increase maximum stack size (i.e. to use manticore)
 
 Examples:
 ```bash
 docker run -it name-of-the-image # basic command
 docker run -it -v "$PWD":/home/whitehat/any-shared-folder-name name-of-the-image  # sharing current folder as any-shared-folder-name
 docker run -it -d --rm name-of-the-image # some useful options
+docker run -it --ulimit stack=100000000:100000000 -d --name container-name name-of-the-image  # i.e. to use manticore
 ```
 
 ## See your existing images
