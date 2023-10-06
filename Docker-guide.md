@@ -1,12 +1,25 @@
-## Prerequisites
+# Index
+- [Prerequisites](#prerequisites)
+  - [Would be great](#would-be-great)
+- [Brief Description](#brief-description)
+- [Anatomy of a Normal Flow of build explained](#anatomy-of-a-normal-flow-of-build-explained)
+  - [Create an image / OS](#create-an-image--os)
+  - [Create an instance / container](#create-an-instance--container)
+- [See your existing images](#see-your-existing-images)
+- [See your existing containers](#see-your-existing-containers)
+- [VS Code work with docker](#vs-code-work-with-docker)
+  - [Pre-requisite](#pre-requisite)
+  - [Now](#now)
+
+# Prerequisites
 - Docker / Docker desktop
 - Git 
 
-### Would be great
+## Would be great
 - VSCode
 - [Docker extension](https://code.visualstudio.com/docs/containers/overview)
 
-## Brief Description
+# Brief Description
 Working with Docker for a normal user it's like working with a Virtual Machine, but in the CLI, without user interface. There are plugins like the one from VSCode that can help us working with Docker.
 
 When working with Docker, you have basically 2 parts:
@@ -15,7 +28,7 @@ When working with Docker, you have basically 2 parts:
 
 Docker it's in theory OS agnostic, so everything applies to Windows, Linux or Mac OS.
 
-## Anatomy of a Normal Flow of build explained
+# Anatomy of a Normal Flow of build explained
 First we do non docker stuff, so we clone the repository to have access to everything.
 ```bash
 git clone https://github.com/Deivitto/auditor-docker.git
@@ -24,7 +37,7 @@ We dive into the folder
 ```bash
 cd auditor-docker
 ```
-### Create an image / OS
+## Create an image / OS
 Now, we do the `docker build`. Parts:
 - `docker build`: Is the command to create an Image
 - `-t` assigns a tag, `:latest` is assigned if no tag is provided.
