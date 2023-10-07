@@ -6,7 +6,7 @@
 **Breaks**: On building time
 
 **Solution**: Remove `yices2` from Dockerfile installation file:
-```bash
+```diff
 - yices2 \
 + # yices2 \ TODO: commented until I debug this on Mac. For Linux or Win users, you can uncomment this
 ```
