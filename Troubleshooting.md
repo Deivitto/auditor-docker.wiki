@@ -1,3 +1,16 @@
+## Mac Os failed on building
+**Issue**: `yices2` is not found by Mac Os on docker building time
+ 
+**Where**: Version `0.1.1` of the auditor toolbox
+
+**Breaks**: On building time
+
+**Solution**: Remove `yices2` from Dockerfile installation file:
+```bash
+- yices2 \
++ # yices2 \ TODO: commented until I debug this on Mac. For Linux or Win users, you can uncomment this
+```
+
 ## heimdall failed to create file
 **Issue**: Cant create heimdall config files inside .bifrost folder
 
