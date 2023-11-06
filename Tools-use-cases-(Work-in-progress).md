@@ -1,5 +1,5 @@
 ## Index
-
+- [Forge](#forge)
 - [Mythril](#mythril)
 - [Slither](#slither)
 - [Picode's Code4rena 4nalyz3r](#picodes-code4rena-4nalyz3r)
@@ -7,7 +7,9 @@
 - [Pyrometer](#pyrometer)
 - [Heimdall](#heimdall)
 - [Certora Prover](#certora-prover)
-
+- [Chisel](#chisel)
+- [Anvil](#anvil)
+- [Cast](#cast)
 
 ## Mythril
 ### Type
