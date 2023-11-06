@@ -44,7 +44,7 @@ docker build -t whitehat-machine-zk . && \
 docker run -it -d --name devops199-zk whitehat-machine-zk
 ```
 
-## Full Branch
+## Full Branch (work in progress, disabled meanwhile)
 
 The `Full` branch contains the complete suite of tools and configurations for extensive auditing purposes.
 
