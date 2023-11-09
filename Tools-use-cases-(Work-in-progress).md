@@ -11,6 +11,27 @@
 - [Anvil](#anvil)
 - [Cast](#cast)
 
+# 0. Pre audit phase
+Here we would like to get the source code, compile it, analyze the bytecode to get the solidity code, etc
+
+## Heimdall
+### Type
+Disassembler and decompiler
+
+### Use Cases Recommendations
+Bytecode analysis, reverse engineering of smart contracts
+
+### Tool Description
+Heimdall is used to disassemble and decompile Ethereum bytecode back into readable Solidity-like code, enabling analysis and review of compiled contracts where the source is not available.
+
+### Command to Launch It
+```shell
+heimdall <bytecode>
+```
+
+# 1. Chilling phase
+This is what I consider the "I have no idea what it's inside the code, I just don't care. This phase is generally after compiling and basic setup
+
 ## Mythril
 ### Type
 Symbolic execution tool
@@ -56,20 +77,7 @@ Quick code reviews, continuous integration, common vulnerability identification
 analyze4 src
 ```
 
-## Halmos
-### Type
-Formal verification tool
-
-### Use Cases Recommendations
-Mathematically rigorous smart contract verification, advanced security assurance
-
-### Tool Description
-Halmos provides formal verification for smart contracts, which involves mathematically proving the correctness of contract logic against a formal specification. It has an amazing integration within Foundry projects and would provide an extra verification to the system after unit tests and fuzzing tests.
-
-### Command to Launch It
-```shell
-halmos
-```
+# Ok let's test it
 
 ## Pyrometer
 ### Type
@@ -86,19 +94,23 @@ Pyrometer focuses on the analysis of numerical ranges within smart contract code
 pyrometer check <contract.sol>
 ```
 
-## Heimdall
+## Echidna
+## Medusa
+## Forge fuzzing
+
+## Halmos
 ### Type
-Disassembler and decompiler
+Formal verification tool
 
 ### Use Cases Recommendations
-Bytecode analysis, reverse engineering of smart contracts
+Mathematically rigorous smart contract verification, advanced security assurance
 
 ### Tool Description
-Heimdall is used to disassemble and decompile Ethereum bytecode back into readable Solidity-like code, enabling analysis and review of compiled contracts where the source is not available.
+Halmos provides formal verification for smart contracts, which involves mathematically proving the correctness of contract logic against a formal specification. It has an amazing integration within Foundry projects and would provide an extra verification to the system after unit tests and fuzzing tests.
 
 ### Command to Launch It
 ```shell
-heimdall <bytecode>
+halmos
 ```
 
 ## Certora Prover
@@ -116,4 +128,9 @@ Certora Prover uses formal methods to verify smart contracts against user-provid
 certoraRun <contract.sol>:<contract>
 ```
 
-Each section outlines the type, recommended use cases, a brief description, and the command to launch the tool (where applicable). Some tools like Code4rena 4n4ly3r and Halmos might not have straightforward command-line commands as they may operate within a specific environment or require more complex setup.
+# Writting PoCs and issues
+## Bug bounty time with QuickPoc
+
+## Issue writer
+
+## Spearbit report generator
