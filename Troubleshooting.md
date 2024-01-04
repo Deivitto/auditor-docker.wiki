@@ -1,3 +1,18 @@
+## Mac Os not working with solc-select
+**Issue**: `solc-select install` doesn't install versions on Mac Os 
+ 
+**Where**: Version `all` of the auditor toolbox
+
+**Breaks**: After building
+
+**Solution**: 
+- Install Rosetta in your MacOs. [Issue reference](https://github.com/Deivitto/auditor-docker/issues/56#issuecomment-1875819343)
+
+Then docker build including platform:
+```
+docker build --platform linux/amd64 -t whitehat-machine .
+```
+
 ## Mac Os failed on building
 **Issue**: `yices2` is not found by Mac Os on docker building time
  
