@@ -7,6 +7,7 @@
   - [Create an instance / container](#create-an-instance--container)
 - [See your existing images](#see-your-existing-images)
 - [See your existing containers](#see-your-existing-containers)
+- [Copy files inside the container](#copy-files-inside-the-container)
 - [VS Code work with docker](#vs-code-work-with-docker)
   - [Pre-requisite](#pre-requisite)
   - [Now](#now)
@@ -85,6 +86,12 @@ aba112043b4c   v0.1.1            "/bin/bash"   2 weeks ago   Up 11 days         
 ```
 ```bash
 docker ps -a
+```
+
+# Copy files inside the container
+In case you don't want to share a whole folder and you just want to copy files inside sometimes, here is a command:
+```bash
+docker cp file.txt containerID:home/whitehat/whatever-folder
 ```
 
 # VS Code work with docker
