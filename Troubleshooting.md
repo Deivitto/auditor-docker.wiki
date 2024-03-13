@@ -1,3 +1,22 @@
+## 4nalyz3r fails reading nodeType
+
+**Issue**: `4nalyz3r` fails due to a unknown bug found in a detector
+ 
+**Where**: Version `all` of the auditor toolbox
+
+**Breaks**: Using 4nalyzer with Dravee detectors
+
+**Solution**: 
+Remove the detector that makes this fail. [Reference](https://github.com/Picodes/4naly3er/issues/48)
+```
+rm ~/.4nalyz3r/src/issues/NC/uselessOverride.ts
+
+```
+Additionally, this usually fails and it's really simple how to find the issue manually, it's on you to remove or not it. [Issue 44](https://github.com/Picodes/4naly3er/issues/44)
+```
+rm ~/.4nalyz3r/src/issues/H/delegateCallInLoop.ts
+```
+
 ## Mac Os not working with solc-select
 **Issue**: `solc-select install` doesn't install versions on Mac Os 
  
